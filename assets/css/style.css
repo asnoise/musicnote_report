@@ -1,0 +1,10 @@
+body{min-height:100vh;background:linear-gradient(145deg,#0a1440,#050716 55%,#000) fixed;color:#e9ecff}
+#logo{height:56px;max-width:180px;object-fit:contain}
+.glass{background:#ffffff0b;border:1px solid #6f7bff40;border-radius:16px;padding:1rem;margin-bottom:1rem;backdrop-filter:blur(14px);box-shadow:0 0 24px #4b5dff1f}
+.btn-neon{background:linear-gradient(90deg,#1668e3,#8438e8);color:#fff;border:0;box-shadow:0 0 12px #7b4dff80}
+.btn-neon:hover,.btn-neon:focus-visible{color:#fff;filter:brightness(1.2)}
+.kpi{height:100%;margin:0}.kpi b{display:block;font-size:1.3rem;color:#9fc2ff;overflow-wrap:anywhere}
+.chart{position:relative;height:330px}.scroll{max-height:360px}
+.table{--bs-table-bg:transparent}
+@media print{.no-print,.dataTables_filter,.dataTables_length,.dataTables_paginate{display:none!important}
+body{background:#fff;color:#000}.glass{box-shadow:none;break-inside:avoid}.kpi b{color:#000}.table{--bs-table-color:#000;--bs-table-striped-color:#000}.scroll{max-height:none}.text-secondary{color:#333!important}canvas{max-width:100%!important}}
