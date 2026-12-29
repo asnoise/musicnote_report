@@ -1,0 +1,32 @@
+<!doctype html><html lang="en" data-bs-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<title>Jonom Digital Royalty Report Analyzer</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+<link href="./assets/css/style.css" rel="stylesheet"></head><body>
+<main class="container-fluid py-3 px-md-4">
+<header class="d-flex align-items-center gap-3 mb-3"><img id="logo" src="./assets/images/jdlogo.png" alt="Jonom Digital logo">
+<div><h1 class="h4 m-0">Jonom Digital</h1><div class="text-secondary">Royalty Report Analyzer</div></div></header>
+<section class="glass no-print"><label for="file" class="form-label">Upload a royalty report (XLSX, XLS or CSV). It stays in your browser.</label>
+<input id="file" type="file" class="form-control" accept=".xlsx,.xls,.csv">
+<div id="messages" class="mt-2" aria-live="polite"></div><div class="table-responsive"><table id="preview" class="table table-sm text-nowrap"></table></div>
+<button id="analyse" class="btn btn-neon" disabled>Analyse report</button> <button id="clear" class="btn btn-outline-light">Clear data</button></section>
+<div id="dash" hidden>
+<section class="glass no-print"><div id="filters" class="row g-2"></div><div class="mt-3 d-flex flex-wrap gap-2">
+<button id="reset" class="btn btn-outline-light">Reset filters</button><button id="pdf" class="btn btn-neon">Download PDF</button>
+<button id="xlsx" class="btn btn-neon">Download Excel</button><button id="csv" class="btn btn-neon">Download CSV</button><button id="print" class="btn btn-outline-light">Print report</button></div></section>
+<div id="kpis" class="row g-2 mb-3"></div><div id="charts" class="row g-3"></div>
+<section class="glass mt-3"><label for="group">Streams and revenue by</label> <select id="group" class="form-select w-auto d-inline-block"><option value="country">Country</option><option value="platform">Platform</option><option value="month">Month</option><option value="year">Year</option></select>
+<div class="table-responsive scroll mt-2"><table id="breakdown" class="table table-sm"></table></div></section>
+<section class="glass"><h2 class="h6">Royalty records</h2><div class="table-responsive"><table id="records" class="table table-striped text-nowrap w-100"></table></div></section>
+</div></main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.8/js/dataTables.bootstrap5.min.js"></script>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script src="./assets/js/analyzer.js"></script><script src="./assets/js/export.js"></script><script src="./assets/js/app.js"></script>
+</body></html>
